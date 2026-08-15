@@ -2,7 +2,7 @@
 
 -+ +- -- +  -  + +  -    +- + -   - +-    + - - + - +  + + -    - +  + - + + +  - + + +-  +--  +
 
-yeah... building my own roblox stealer :P. I Don't Really Know About Python & C++ So I Will Probably Use More AI Than Using Real Coding Skills xD.
+yeah... building my own roblox stealer :P. I Don't Really Know About Python & C++ So I Will Probably Use More AI Than Using Real Coding Skills xD. (tbh is anyone really going to use this?? XDDD)
 
 - so my idea is like this:
 - + 1: check for current browser's saved passwords
