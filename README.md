@@ -12,7 +12,7 @@ yeah... building my own roblox stealer :P. I Don't Really Know About Python & C+
 - + 5: The Extension Will Change Roblox Password Automatically Using Browser's Cookie & x-bound-auth-token (the stealer will automatically set the browser-extension so it knows the user's password before trying to change target's Password.)
 - + 6: Open the browser invisibly to the user and open the Roblox account settings tab, and let the extension do the rest...
 - + 7: Once done, wait a few seconds until you get a new Roblox cookie (Roblox resets the cookie when the password is changed) and the username and send them to a webhook.
-- + 9: Log out of Roblox, And Auto-Delete The Browser-Extension.
+- + 8: Log out of Roblox, And Auto-Delete The Browser-Extension.
 -+ +- -- +  -  + +  -    +- + -   - +-    + - - + - +  + + -    - +  + - + + +  - + + +-  +--  +
 BACK EXIT IN CASE SOMETHING GOES WRONG IN THE PROCESS: obtain the cookie and simply send it to the webhook. since we can't really do anymore. It's not like I actually want to break the computer or anything like that XD
 ----------+++++++++++++++----------------++++++++++++++++++
